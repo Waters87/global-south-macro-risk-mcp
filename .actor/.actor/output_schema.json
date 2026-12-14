@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Global South Macro & Sovereign Risk Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Country Macro & Sovereign Risk Records",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
