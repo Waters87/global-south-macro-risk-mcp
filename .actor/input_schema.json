@@ -1,0 +1,30 @@
+{
+  "title": "Global South Macro & Sovereign Risk Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "countries": {
+      "title": "Country Codes (ISO-2 or ISO-3, Max 40)",
+      "type": "array",
+      "description": "List of Global South or emerging economy ISO-2/ISO-3 codes (e.g., IN, BR, ZA, NG, KE, EG, ID, VN, MX, AR, TR, PK, BD, ET, GH).",
+      "editor": "stringList",
+      "default": ["IN", "BR", "ZA", "KE", "VN", "NG", "ID", "MX"],
+      "maxItems": 40
+    },
+    "lookbackYears": {
+      "title": "Latest Data Window (Years)",
+      "type": "integer",
+      "description": "Number of recent calendar years to scan for the latest verified official release per indicator (1–5).",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "includeImfProjections": {
+      "title": "Include IMF WEO Forward Projections",
+      "type": "boolean",
+      "description": "Fetch IMF World Economic Outlook (WEO) current/next-year real GDP growth and inflation forecasts alongside World Bank historical actuals.",
+      "default": true
+    }
+  },
+  "required": ["countries"]
+}
