@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "global-south-macro-risk-mcp",
+  "title": "Global South Sovereign Debt, FX & Macro Risk MCP",
+  "description": "Compare live official sovereign external debt, FX reserves, inflation, GDP growth, and current-account balances across up to 40 Global South & emerging economies in a single batch call (World Bank + IMF JSON APIs).",
+  "version": "0.0",
+  "buildTag": "latest",
+  "usesStandbyMode": false,
+  "defaultMemoryMbytes": 128,
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 60,
+    "memoryMbytes": 128
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json"
+}
