@@ -1,0 +1,16 @@
+{
+  "name": "global-south-macro-risk-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Batch Global South & Emerging Market Sovereign Debt, FX Reserve, Inflation & Macro Risk Comparator (World Bank + IMF Official APIs)",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
